@@ -6,7 +6,7 @@ title: "Formalize Polynomial Bound for Limit Cycles of Planar Polynomial Vector 
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/#step-pm-117-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Polynom
 ### Unlocks
 
 - [[programs/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/pm-117-frontier|Map barriers, subcases & attack frontier for Polynomial Bound for Limit Cycles of Planar Polynomial Vector Fields]]
+- [[programs/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/frt_20a263bf34fe|Push the frontier: Polynomial Bound for Limit Cycles of Planar Polynomial Vector Fields]]
 
 <!-- agihome:end -->
 
