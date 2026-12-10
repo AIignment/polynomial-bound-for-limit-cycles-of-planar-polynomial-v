@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Polynomial Bound for Limit 
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 2
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/#step-pm-117-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/frt_20a263bf34fe|Push the frontier: Polynomial Bound for Limit Cycles of Planar Polynomial Vector Fields]]
+- [[programs/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/frt_e6c5c44b7185|Push the frontier: Polynomial Bound for Limit Cycles of Planar Polynomial Vector Fields]]
 
 <!-- agihome:end -->
 

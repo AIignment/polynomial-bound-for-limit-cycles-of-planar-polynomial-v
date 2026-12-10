@@ -6,7 +6,7 @@ title: "Push the frontier: Polynomial Bound for Limit Cycles of Planar Polynomia
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/#step-frt_20a263bf34fe"
@@ -34,6 +34,7 @@ Determine whether the number K of limit cycles of every planar polynomial differ
 ### Unlocks
 
 - [[programs/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/task_aa87e1658f6b2280|Derive the return multiplier and the stability of radial cycles]]
+- [[programs/polynomial-bound-for-limit-cycles-of-planar-polynomial-v/frt_e6c5c44b7185|Push the frontier: Polynomial Bound for Limit Cycles of Planar Polynomial Vector Fields]]
 
 <!-- agihome:end -->
 
